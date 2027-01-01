@@ -134,7 +134,9 @@
       status_sat: "مغلق اليوم — نلقاكم غداً",
       status_before_lunch: "نفتح على الساعة 12:00",
       status_before_dinner: "نعود على الساعة 19:00",
-      status_closed: "مغلق الآن"
+      status_closed: "مغلق الآن",
+      mb_call: "اتصال",
+      mb_map: "الموقع"
     },
     fr: {
       top_addr: "135 Rue Didouche Mourad — Sidi M'Hamed, Alger-Centre",
@@ -270,7 +272,9 @@
       status_sat: "Fermé aujourd'hui — à demain",
       status_before_lunch: "Ouverture à 12h00",
       status_before_dinner: "Reprise à 19h00",
-      status_closed: "Fermé actuellement"
+      status_closed: "Fermé actuellement",
+      mb_call: "Appeler",
+      mb_map: "Accès"
     }
   };
 
@@ -490,6 +494,19 @@
   lbModal.querySelectorAll('[data-close-lightbox]').forEach(el => {
     el.addEventListener('click', () => closeModal(lbModal));
   });
+
+  // Touch swipe navigation for Lightbox on mobile
+  let touchStartX = 0;
+  lbModal.addEventListener('touchstart', (e) => {
+    if (e.changedTouches && e.changedTouches.length) touchStartX = e.changedTouches[0].clientX;
+  }, { passive: true });
+  lbModal.addEventListener('touchend', (e) => {
+    if (!e.changedTouches || !e.changedTouches.length) return;
+    const dx = e.changedTouches[0].clientX - touchStartX;
+    if (Math.abs(dx) > 45) {
+      showLightbox(dx > 0 ? lbIndex - 1 : lbIndex + 1);
+    }
+  }, { passive: true });
 
   // Keyboard controls for modals
   document.addEventListener('keydown', (e) => {
