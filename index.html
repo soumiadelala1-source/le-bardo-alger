@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مطعم الباردو — Restaurant Le Bardo | 135 شارع ديدوش مراد، الجزائر</title>
+<meta name="description" content="مطعم الباردو في قلب الجزائر العاصمة — 135 شارع ديدوش مراد. مطبخ عاصمي راقٍ، مقبلات تقليدية، مشويات ومأكولات بحرية. للحجز: 0770 50 24 98 / 0555 14 15 08.">
+<meta property="og:title" content="مطعم الباردو — Restaurant Le Bardo · Alger">
+<meta property="og:description" content="مائدة راقية في قلب شارع ديدوش مراد، الجزائر العاصمة. الحجز عبر الهاتف أو واتساب.">
+<meta property="og:type" content="restaurant.restaurant">
+<meta property="og:image" content="images/ig/entree.jpg">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231f352c'/%3E%3Crect x='6' y='6' width='52' height='52' fill='none' stroke='%239a7744' stroke-width='1.5'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='32' fill='%23f3ede2'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=IBM+Plex+Sans+Arabic:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Restaurant Le Bardo — مطعم الباردو",
+  "servesCuisine": ["Algerian", "Mediterranean", "Fine Dining"],
+  "telephone": ["+213770502498", "+213555141508"],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "135 Rue Didouche Mourad",
+    "addressLocality": "Sidi M'Hamed, Alger Centre",
+    "addressCountry": "DZ"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 36.761577,
+    "longitude": 3.0479893
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "12:00",
+      "closes": "14:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "19:00",
+      "closes": "23:30"
+    }
+  ],
+  "sameAs": [
+    "https://www.instagram.com/restaurant_le_bardo/",
+    "https://maps.app.goo.gl/BF1F6Rx4Jh7t9KKVA"
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="topline">
+  <span class="topline__addr" data-i18n="top_addr">135 شارع ديدوش مراد — سيدي امحمد، الجزائر الوسطى</span>
+  <div class="topline__group">
+    <span class="topline__status" id="status" aria-live="polite"></span>
+    <a href="tel:+213770502498" class="ltr">0770 50 24 98</a>
+  </div>
+</div>
+
+<header class="masthead" id="masthead">
+  <nav class="nav nav--start" aria-label="Primary navigation">
+    <a href="#house" data-nav="house" data-i18n="nav_house">البيت</a>
+    <a href="#menu" data-nav="menu" data-i18n="nav_menu">القائمة</a>
+    <a href="#gallery" data-nav="gallery" data-i18n="nav_gallery">الصور</a>
+  </nav>
+
+  <a href="#top" class="brand" aria-label="مطعم الباردو">
+    <span class="brand__ar" data-i18n="brand_name">الباردو</span>
+    <span class="brand__sub">Le Bardo · Alger</span>
+  </a>
+
+  <nav class="nav nav--end" aria-label="Secondary navigation">
+    <a href="#hours" data-nav="hours" data-i18n="nav_hours">المواعيد</a>
+    <a href="#official" data-nav="official" data-i18n="nav_official">الروابط الرسمية</a>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-lang="ar" class="is-active">عربي</button>
+      <button type="button" data-lang="fr">FR</button>
+    </div>
+    <button type="button" class="nav-cta" data-open-reserve data-i18n="nav_reserve">احجز</button>
+  </nav>
+
+  <div class="lang-switch mobile-lang" role="group" aria-label="Language">
+    <button type="button" data-lang="ar" class="is-active">ع</button>
+    <button type="button" data-lang="fr">FR</button>
+  </div>
+  <button type="button" class="burger" aria-label="القائمة" aria-expanded="false"><span></span><span></span></button>
+  <div class="progress-bar" id="progressBar"></div>
+</header>
+
+<div class="drawer" id="drawer" hidden>
+  <a href="#house" data-i18n="nav_house">البيت</a>
+  <a href="#menu" data-i18n="nav_menu">القائمة</a>
+  <a href="#gallery" data-i18n="nav_gallery">الصور</a>
+  <a href="#hours" data-i18n="nav_hours">المواعيد</a>
+  <a href="#official" data-i18n="nav_official">الروابط الرسمية</a>
+  <a href="#find" data-i18n="nav_find">الوصول</a>
+  <button type="button" class="btn" data-open-reserve data-i18n="hero_cta">احجز طاولة</button>
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button type="button" data-lang="ar" class="is-active">العربية</button>
+    <button type="button" data-lang="fr">Français</button>
+  </div>
+  <div class="drawer__phones">
+    <a href="tel:+213770502498" class="ltr">0770 50 24 98</a>
+    <a href="tel:+213555141508" class="ltr">0555 14 15 08</a>
+  </div>
+</div>
+
+<main id="top">
+
+  <section class="hero">
+    <figure class="hero__media">
+      <img src="images/ig/entree.jpg" alt="طبق مقبلات على طاولة في قاعة مطعم الباردو">
+      <figcaption class="hero__caption">
+        <span data-i18n="hero_photo_cap">تيمبال المقبلات — قاعة الباردو</span>
+        <span class="hero__coords">36.7616° N, 3.0480° E</span>
+      </figcaption>
+    </figure>
+
+    <div class="hero__text">
+      <p class="kicker" data-i18n="hero_kicker">مطبخ راقٍ · 135 شارع ديدوش مراد</p>
+      <h1 data-i18n-html="hero_title">مائدة في قلب العاصمة،<br>تُطبخ على مهل.</h1>
+      <p class="hero__lede" data-i18n="hero_lede">
+        بسطيلة باللوز، ستيك بزبدة الأعشاب، وقمبري بصلصته الحمراء فوق أرز بالزعفران.
+        أطباق نعرفها جيداً، نقدّمها بعناية — على مفارش بيضاء وضوء هادئ.
+      </p>
+      <div class="hero__actions">
+        <button type="button" class="btn" data-open-reserve data-i18n="hero_cta">احجز طاولة</button>
+        <a class="link" href="#menu" data-i18n="hero_menu_link">تصفّح القائمة</a>
+      </div>
+
+      <div class="hero__meta">
+        <p class="hero__fr fr"><em>Gastronomie raffinée, au cœur d'Alger.</em></p>
+        <a class="hero__ig-link ltr" href="https://www.instagram.com/restaurant_le_bardo/" target="_blank" rel="noopener">
+          @restaurant_le_bardo ↗
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="house" id="house">
+    <div class="house__aside">
+      <div class="house__head">
+        <div class="sec-eyebrow">01 — La maison</div>
+        <h2 data-i18n="house_title">البيت</h2>
+        <p class="fr" data-i18n="house_sub"><em>Rue Didouche Mourad · Alger</em></p>
+      </div>
+      <blockquote class="house__quote" data-i18n="house_quote">
+        « Une table d'exception, un art de vivre. »
+      </blockquote>
+    </div>
+
+    <div class="house__body">
+      <p class="dropcap" data-i18n="house_p1">
+        في الطابق الأرضي لعمارة قديمة من عمارات ديدوش مراد، على بُعد خطوات من متحف الباردو الذي أخذنا منه الاسم،
+        نستقبل ضيوفنا في قاعة هادئة: مفارش بيضاء، ضوء خافت، وصوت الشارع يصل من بعيد.
+      </p>
+      <p data-i18n="house_p2">
+        على قائمتنا تلتقي البسطيلة والبوراك مع الستيك وفيليه البقر والكوردون بلو. نحترم الوصفة كما هي، ونهتم كثيراً
+        بطريقة التقديم وجودة الخدمة. أغلب ضيوفنا عائلات، وبعضهم يأتي لغداء عمل، وآخرون يعودون كل أسبوع لنفس الطاولة.
+      </p>
+      <ul class="facts">
+        <li><b data-i18n="fact1_b">الغداء</b><span data-i18n="fact1_s">يومياً من 12:00 إلى 14:00</span></li>
+        <li><b data-i18n="fact2_b">العشاء</b><span data-i18n="fact2_s">يومياً من 19:00 إلى 23:30</span></li>
+        <li><b data-i18n="fact3_b">الأجواء</b><span data-i18n="fact3_s">هادئة ومناسبة للعائلات والأعمال</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="menu__top">
+      <div class="menu__head">
+        <div class="sec-eyebrow">02 — La carte</div>
+        <h2 data-i18n="menu_title">من القائمة</h2>
+        <p data-i18n="menu_sub">مختارات من أطباقنا. تتغيّر بعض الاختيارات حسب الموسم وما يصلنا من السوق.</p>
+      </div>
+      <div class="menu__tabs" role="tablist" aria-label="Menu categories">
+        <button type="button" class="tab is-active" data-filter="all" data-i18n="tab_all">الكل</button>
+        <button type="button" class="tab" data-filter="entrees" data-i18n="tab_entrees">للبداية</button>
+        <button type="button" class="tab" data-filter="plats" data-i18n="tab_plats">الأطباق</button>
+        <button type="button" class="tab" data-filter="mer" data-i18n="tab_mer">من البحر</button>
+        <button type="button" class="tab" data-filter="douceurs" data-i18n="tab_douceurs">للختام</button>
+      </div>
+    </div>
+
+    <div class="menu__layout" id="menuLayout">
+      <div class="card menu__group" data-cat="entrees">
+        <h3><span data-i18n="cat_entrees">للبداية</span> <small>Entrées</small></h3>
+        <div class="dish">
+          <span class="dish__name"><span data-i18n="d1_n">صحن الباردو</span><span class="dish__badge" data-i18n="badge_sig">توقيع البيت</span></span>
+          <span class="dish__desc" data-i18n="d1_d">بسطيلة، سلاطة مشوية، بوراك، كروكيت</span>
+        </div>
+        <div class="dish">
+          <span class="dish__name" data-i18n="d2_n">البسطيلة</span>
+          <span class="dish__desc" data-i18n="d2_d">أوراق مقرمشة، لوز محمّص ولمسة ليمون</span>
+        </div>
+        <div class="dish">
+          <span class="dish__name" data-i18n="d3_n">تيمبال المقبلات</span>
+          <span class="dish__desc" data-i18n="d3_d">طبقات باردة متوازنة مع الخيار والطماطم</span>
+        </div>
+        <div class="dish">
+          <span class="dish__name" data-i18n="d4_n">بوراك عاصمي</span>
+          <span class="dish__desc" data-i18n="d4_d">لحم مفروم، بقدونس وتوابل خفيفة</span>
+        </div>
+      </div>
+
+      <div class="card menu__group" data-cat="plats">
+        <h3><span data-i18n="cat_plats">من البيت</span> <small>Plats</small></h3>
+        <div class="dish">
+          <span class="dish__name"><span data-i18n="d5_n">الستيك المشوي</span><span class="dish__badge" data-i18n="badge_sig">توقيع البيت</span></span>
+          <span class="dish__desc" data-i18n="d5_d">زبدة الأعشاب، كروكيت البطاطا وخضر طازجة</span>
+        </div>
+        <div class="dish">
+          <span class="dish__name" data-i18n="d6_n">فيليه البقر</span>
+          <span class="dish__desc" data-i18n="d6_d">صلصة الفلفل، خضر سوتيه</span>
+        </div>
+        <div class="dish">
+          <span class="dish__name" data-i18n="d7_n">طبق الباردو</span>
+          <span class="dish__desc" data-i18n="d7_d">مشوي بتوقيع المطبخ مع بطاطا مقلية</span>
+        </div>
+        <div class="dish">
+          <span class="dish__name" data-i18n="d8_n">كوردون بلو</span>
+          <span class="dish__desc" data-i18n="d8_d">صلصة بيضاء دافئة وخضر الموسم</span>
+        </div>
+        <div class="dish">
+          <span class="dish__name" data-i18n="d9_n">طاجين زيتون</span>
+          <span class="dish__desc" data-i18n="d9_d">دجاج وزيتون أخضر على الطريقة العاصمية</span>
+        </div>
+      </div>
+
+      <div class="card menu__group" data-cat="mer">
+        <h3><span data-i18n="cat_mer">من البحر</span> <small>La mer</small></h3>
+        <div class="dish">
+          <span class="dish__name"><span data-i18n="d10_n">قمبري بالصلصة</span><span class="dish__badge" data-i18n="badge_fav">الأكثر طلباً</span></span>
+          <span class="dish__desc" data-i18n="d10_d">أرز بالزعفران وصلصة حمراء مع ريحان طازج</span>
+        </div>
+        <div class="dish">
+          <span class="dish__name" data-i18n="d11_n">سمك اليوم</span>
+          <span class="dish__desc" data-i18n="d11_d">مشوي على الطريقة المتوسطية مع الليمون</span>
+        </div>
+        <p class="note" data-i18n="note_mer">السمك حسب ما يصل من السوق يومياً. اسأل النادل عن اختيار اليوم.</p>
+      </div>
+
+      <div class="card menu__group" data-cat="douceurs">
+        <h3><span data-i18n="cat_douceurs">للختام</span> <small>Douceurs</small></h3>
+        <div class="dish">
+          <span class="dish__name" data-i18n="d12_n">كريم بروليه</span>
+          <span class="dish__desc" data-i18n="d12_d">فستق مطحون، عنب طازج، نعناع ورقائق مقرمشة</span>
+        </div>
+        <div class="dish">
+          <span class="dish__name" data-i18n="d13_n">حلويات تقليدية</span>
+          <span class="dish__desc" data-i18n="d13_d">مع كأس شاي بالنعناع</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu__highlights">
+      <figure class="menu__photo" data-lightbox="images/ig/assiette.jpg" data-caption-ar="صحن الباردو — تشكيلة المقبلات" data-caption-fr="L'Assiette Bardo — assortiment d'entrées">
+        <div class="photo-frame"><img src="images/ig/assiette.jpg" alt="صحن الباردو" loading="lazy"></div>
+        <figcaption><span data-i18n="ph1_c">صحن الباردو</span><span>Entrées</span></figcaption>
+      </figure>
+      <figure class="menu__photo" data-lightbox="images/ig/bastilla.jpg" data-caption-ar="البسطيلة باللوز والليمون" data-caption-fr="La Bastilla aux amandes et citron">
+        <div class="photo-frame"><img src="images/ig/bastilla.jpg" alt="البسطيلة" loading="lazy"></div>
+        <figcaption><span data-i18n="ph2_c">البسطيلة</span><span>Tradition</span></figcaption>
+      </figure>
+      <figure class="menu__photo" data-lightbox="images/ig/crevettes.jpg" data-caption-ar="قمبري بالصلصة وأرز بالزعفران" data-caption-fr="Crevettes en sauce & riz safrané">
+        <div class="photo-frame"><img src="images/ig/crevettes.jpg" alt="قمبري بالصلصة" loading="lazy"></div>
+        <figcaption><span data-i18n="ph3_c">قمبري بالصلصة</span><span>La mer</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="gallery-sec" id="gallery">
+    <div class="gallery-sec__head">
+      <div>
+        <div class="sec-eyebrow">03 — Photographies</div>
+        <h2 data-i18n="gal_title">من مائدتنا</h2>
+      </div>
+      <a class="link" href="https://www.instagram.com/restaurant_le_bardo/" target="_blank" rel="noopener" data-i18n="gal_ig">
+        شاهد المزيد على إنستغرام ←
+      </a>
+    </div>
+
+    <div class="gallery-grid">
+      <figure class="g-item g-item--wide" data-lightbox="images/ig/steak.jpg" data-caption-ar="الستيك المشوي مع زبدة الأعشاب والخضر" data-caption-fr="Steak grillé au beurre d'herbes et légumes">
+        <img src="images/ig/steak.jpg" alt="ستيك مشوي بزبدة الأعشاب" loading="lazy">
+        <figcaption data-i18n="g1">الستيك المشوي بزبدة الأعشاب</figcaption>
+      </figure>
+      <figure class="g-item" data-lightbox="images/ig/steak2.jpg" data-caption-ar="ستيك وكروكيت البطاطا المقرمشة" data-caption-fr="Steak et croquettes croustillantes">
+        <img src="images/ig/steak2.jpg" alt="ستيك وكروكيت" loading="lazy">
+        <figcaption data-i18n="g2">ستيك وكروكيت</figcaption>
+      </figure>
+      <figure class="g-item" data-lightbox="images/ig/dessert.jpg" data-caption-ar="كريم بروليه بالفستق والنعناع" data-caption-fr="Crème brûlée à la pistache">
+        <img src="images/ig/dessert.jpg" alt="كريم بروليه" loading="lazy">
+        <figcaption data-i18n="g3">كريم بروليه</figcaption>
+      </figure>
+      <figure class="g-item" data-lightbox="images/ig/cordonbleu.jpg" data-caption-ar="كوردون بلو مع بطاطا مقلية وسلطة خضر" data-caption-fr="Cordon bleu, frites et salade">
+        <img src="images/ig/cordonbleu.jpg" alt="كوردون بلو" loading="lazy">
+        <figcaption data-i18n="g4">كوردون بلو</figcaption>
+      </figure>
+      <figure class="g-item" data-lightbox="images/ig/signature.jpg" data-caption-ar="طبق الباردو بتوقيع البيت" data-caption-fr="Assiette signature du Bardo">
+        <img src="images/ig/signature.jpg" alt="طبق الباردو المشوي" loading="lazy">
+        <figcaption data-i18n="g5">طبق الباردو</figcaption>
+      </figure>
+      <figure class="g-item g-item--wide" data-lightbox="images/ig/entree.jpg" data-caption-ar="تيمبال المقبلات على طاولة الباردو" data-caption-fr="Timbale d'entrée sur table dressée">
+        <img src="images/ig/entree.jpg" alt="تيمبال المقبلات" loading="lazy">
+        <figcaption data-i18n="g6">تيمبال المقبلات — قاعة الطعام</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="strip">
+    <p data-i18n-html="strip_text">المطبخ يُفتح عند الظهر،<br>ويبقى مضاءً حتى الحادية عشرة والنصف ليلاً.</p>
+    <span class="strip__sub">12h00 – 14h00 &nbsp;·&nbsp; 19h00 – 23h30</span>
+  </section>
+
+  <section class="hours" id="hours">
+    <div class="hours__col">
+      <div class="sec-eyebrow">04 — Horaires</div>
+      <h2 data-i18n="hours_title">المواعيد</h2>
+      <table class="hours__table" id="hoursTable">
+        <tbody>
+          <tr data-day="0"><th data-today-label="اليوم" data-i18n="day_0">الأحد</th><td class="ltr">12:00 – 14:00</td><td class="ltr">19:00 – 23:30</td></tr>
+          <tr data-day="1"><th data-today-label="اليوم" data-i18n="day_1">الإثنين</th><td class="ltr">12:00 – 14:00</td><td class="ltr">19:00 – 23:30</td></tr>
+          <tr data-day="2"><th data-today-label="اليوم" data-i18n="day_2">الثلاثاء</th><td class="ltr">12:00 – 14:00</td><td class="ltr">19:00 – 23:30</td></tr>
+          <tr data-day="3"><th data-today-label="اليوم" data-i18n="day_3">الأربعاء</th><td class="ltr">12:00 – 14:00</td><td class="ltr">19:00 – 23:30</td></tr>
+          <tr data-day="4"><th data-today-label="اليوم" data-i18n="day_4">الخميس</th><td class="ltr">12:00 – 14:00</td><td class="ltr">19:00 – 23:30</td></tr>
+          <tr data-day="5"><th data-today-label="اليوم" data-i18n="day_5">الجمعة</th><td class="ltr">12:00 – 14:00</td><td class="ltr">19:00 – 23:30</td></tr>
+          <tr data-day="6" class="closed"><th data-today-label="اليوم" data-i18n="day_6">السبت</th><td colspan="2" data-i18n="closed">مغلق</td></tr>
+        </tbody>
+      </table>
+      <p class="small" data-i18n="hours_note">المواعيد قد تتغيّر في رمضان والأعياد الرسمية — يُفضّل التأكد عبر الهاتف أو إنستغرام.</p>
+    </div>
+
+    <div class="reserve">
+      <div class="sec-eyebrow">Réservation</div>
+      <h2 data-i18n="res_title">الحجز</h2>
+      <p data-i18n="res_lede">الحجز المسبق أضمن، خصوصاً مساء الخميس والجمعة. للمجموعات أكثر من ثمانية أشخاص، يُرجى الاتصال قبل يوم على الأقل.</p>
+      <div class="reserve__phones">
+        <a class="phone ltr" href="tel:+213770502498">0770 50 24 98</a>
+        <a class="phone phone--2 ltr" href="tel:+213555141508">0555 14 15 08</a>
+      </div>
+      <div class="reserve__actions">
+        <button type="button" class="btn" data-open-reserve data-i18n="res_btn">تجهيز طلب حجز</button>
+        <a class="btn btn--ghost" href="https://wa.me/213770502498" target="_blank" rel="noopener" data-i18n="res_wa">واتساب مباشر</a>
+      </div>
+      <p class="fr"><em>Réservation conseillée — arabe, français &amp; kabyle.</em></p>
+    </div>
+  </section>
+
+  <section class="official" id="official">
+    <div class="official__head">
+      <div class="sec-eyebrow">05 — Présence officielle</div>
+      <h2 data-i18n="off_title">المواقع والصفحات الرسمية</h2>
+      <p data-i18n="off_sub">قنوات التواصل والموقع المعتمدة لمطعم الباردو — لمتابعة جديد الأطباق، الحجز، أو الوصول المباشر.</p>
+    </div>
+
+    <div class="official__list">
+      <a class="official__row" href="https://www.instagram.com/restaurant_le_bardo/" target="_blank" rel="noopener">
+        <span class="official__left">
+          <span class="official__label">Instagram</span>
+          <span class="official__meta">
+            <span class="ltr">@restaurant_le_bardo</span>
+            <span class="official__badge" data-i18n="off_verified">حساب رسمي</span>
+          </span>
+        </span>
+        <span class="official__arrow">↗</span>
+      </a>
+
+      <a class="official__row" href="https://maps.app.goo.gl/BF1F6Rx4Jh7t9KKVA" target="_blank" rel="noopener">
+        <span class="official__left">
+          <span class="official__label">Google Maps</span>
+          <span class="official__meta">
+            <span data-i18n="off_maps_meta">الموقع الدقيق، الاتجاهات وتقييمات الزوّار</span>
+            <span class="official__badge" data-i18n="off_verified">معتمد</span>
+          </span>
+        </span>
+        <span class="official__arrow">↗</span>
+      </a>
+
+      <a class="official__row" href="https://wa.me/213770502498" target="_blank" rel="noopener">
+        <span class="official__left">
+          <span class="official__label">WhatsApp</span>
+          <span class="official__meta">
+            <span class="ltr">+213 770 50 24 98</span>
+            <span class="official__badge" data-i18n="off_direct">حجز سريع</span>
+          </span>
+        </span>
+        <span class="official__arrow">↗</span>
+      </a>
+
+      <a class="official__row" href="tel:+213770502498">
+        <span class="official__left">
+          <span class="official__label" data-i18n="off_tel1">الهاتف الرئيسي</span>
+          <span class="official__meta"><span class="ltr">0770 50 24 98</span></span>
+        </span>
+        <span class="official__arrow">↗</span>
+      </a>
+
+      <a class="official__row" href="tel:+213555141508">
+        <span class="official__left">
+          <span class="official__label" data-i18n="off_tel2">الخط الثاني</span>
+          <span class="official__meta"><span class="ltr">0555 14 15 08</span></span>
+        </span>
+        <span class="official__arrow">↗</span>
+      </a>
+
+      <a class="official__row" href="https://www.google.com/search?q=Restaurant+Le+Bardo+135+Rue+Didouche+Mourad+Alger" target="_blank" rel="noopener">
+        <span class="official__left">
+          <span class="official__label" data-i18n="off_reviews">تقييمات الزوّار والأدلة</span>
+          <span class="official__meta">
+            <span data-i18n="off_reviews_meta">TripAdvisor · Petit Futé · RestoAlgérie</span>
+            <span class="official__badge official__badge--guide" data-i18n="off_guide">أدلة</span>
+          </span>
+        </span>
+        <span class="official__arrow">↗</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="find" id="find">
+    <div class="find__info">
+      <div class="sec-eyebrow">06 — Accès</div>
+      <h2 data-i18n="find_title">الوصول</h2>
+      <address data-i18n-html="find_addr">
+        135 شارع ديدوش مراد<br>
+        سيدي امحمد، الجزائر الوسطى
+      </address>
+      <p class="small" data-i18n="find_note">قرب متحف الباردو، على بُعد دقائق مشياً من ساحة أول ماي. موقف السيارات في الشارع محدود — الأفضل المترو أو سيارة أجرة.</p>
+      <div class="find__actions">
+        <a class="btn btn--sm" href="https://maps.app.goo.gl/BF1F6Rx4Jh7t9KKVA" target="_blank" rel="noopener" data-i18n="find_btn">افتح في خرائط Google</a>
+        <button type="button" class="link" id="copyAddrBtn" data-i18n="copy_addr">نسخ العنوان</button>
+      </div>
+      <p class="copy-feedback" id="copyFeedback" aria-live="polite"></p>
+    </div>
+    <div class="find__map">
+      <iframe
+        title="موقع مطعم الباردو"
+        src="https://maps.google.com/maps?q=36.761577,3.0479893&z=17&output=embed"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__top">
+    <div class="foot__brand" data-i18n="brand_name">الباردو</div>
+    <p class="foot__tagline">Gastronomie raffinée au cœur d'Alger</p>
+  </div>
+  <div class="foot__cols">
+    <div>
+      <h4 data-i18n="foot_addr_h">العنوان</h4>
+      <p data-i18n-html="foot_addr">135 شارع ديدوش مراد<br>سيدي امحمد، الجزائر الوسطى</p>
+    </div>
+    <div>
+      <h4 data-i18n="foot_res_h">الحجز</h4>
+      <a href="tel:+213770502498" class="ltr">0770 50 24 98</a>
+      <a href="tel:+213555141508" class="ltr">0555 14 15 08</a>
+      <a href="https://wa.me/213770502498" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <div>
+      <h4 data-i18n="foot_off_h">الصفحات الرسمية</h4>
+      <a href="https://www.instagram.com/restaurant_le_bardo/" target="_blank" rel="noopener">Instagram (@restaurant_le_bardo)</a>
+      <a href="https://maps.app.goo.gl/BF1F6Rx4Jh7t9KKVA" target="_blank" rel="noopener">Google Maps</a>
+      <a href="https://www.google.com/search?q=Restaurant+Le+Bardo+135+Rue+Didouche+Mourad+Alger" target="_blank" rel="noopener">TripAdvisor / Guides</a>
+    </div>
+    <div>
+      <h4 data-i18n="foot_nav_h">الأقسام</h4>
+      <a href="#house" data-i18n="nav_house">البيت</a>
+      <a href="#menu" data-i18n="nav_menu">القائمة</a>
+      <a href="#gallery" data-i18n="nav_gallery">الصور</a>
+      <a href="#hours" data-i18n="nav_hours">المواعيد</a>
+    </div>
+  </div>
+  <div class="foot__bottom">
+    <p>© <span id="year"></span> <span data-i18n="foot_copy">مطعم الباردو — Restaurant Le Bardo, Alger</span></p>
+    <span class="ltr">36.7616° N · 3.0480° E</span>
+  </div>
+</footer>
+
+<!-- Reservation Modal -->
+<div class="modal" id="reserveModal" hidden role="dialog" aria-modal="true" aria-labelledby="reserveModalTitle">
+  <div class="modal__backdrop" data-close-modal></div>
+  <div class="modal__panel">
+    <button type="button" class="modal__close" data-close-modal aria-label="إغلاق">×</button>
+    <h3 id="reserveModalTitle" data-i18n="modal_title">احجز طاولتك</h3>
+    <p class="modal__sub" data-i18n="modal_sub">اختر التفاصيل وسنجهّز لك رسالة جاهزة عبر واتساب أو اتصال مباشر. لا يُعدّ الحجز مؤكداً إلا بعد ردّ المطعم.</p>
+
+    <form id="reserveForm">
+      <div class="field">
+        <label for="resName" data-i18n="f_name">الاسم</label>
+        <input id="resName" name="name" type="text" required placeholder="محمد / Karim">
+      </div>
+      <div class="form-grid">
+        <div class="field">
+          <label for="resDate" data-i18n="f_date">التاريخ</label>
+          <input id="resDate" name="date" type="date" required>
+        </div>
+        <div class="field">
+          <label for="resGuests" data-i18n="f_guests">عدد الأشخاص</label>
+          <select id="resGuests" name="guests">
+            <option value="1">1</option>
+            <option value="2" selected>2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="8">8</option>
+            <option value="10">10+</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="resService" data-i18n="f_service">الفترة</label>
+        <select id="resService" name="service">
+          <option value="lunch" data-i18n="f_lunch">الغداء (12:00 – 14:00)</option>
+          <option value="dinner" selected data-i18n="f_dinner">العشاء (19:00 – 23:30)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="resNote" data-i18n="f_note">ملاحظة (اختياري)</label>
+        <textarea id="resNote" name="note" rows="2" data-i18n-placeholder="f_note_ph" placeholder="مناسبة خاصة، طاولة هادئة..."></textarea>
+      </div>
+      <button type="submit" class="btn form-submit" data-i18n="f_submit">تجهيز طلب الحجز</button>
+    </form>
+
+    <div id="reserveResult" hidden>
+      <div class="res-summary" id="resSummary"></div>
+      <div class="res-actions">
+        <a class="btn" id="resWaLink" href="https://wa.me/213770502498" target="_blank" rel="noopener" data-i18n="res_send_wa">إرسال عبر واتساب</a>
+        <a class="btn btn--ghost" href="tel:+213770502498" data-i18n="res_call_now">اتصال مباشر: 0770 50 24 98</a>
+        <button type="button" class="link" id="resEditBtn" style="align-self:center;margin-top:6px" data-i18n="res_edit">تعديل التفاصيل</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Lightbox Modal -->
+<div class="modal" id="lightboxModal" hidden role="dialog" aria-modal="true" aria-label="عرض الصورة">
+  <div class="modal__backdrop" data-close-lightbox></div>
+  <button type="button" class="lightbox__close" data-close-lightbox aria-label="إغلاق">×</button>
+  <button type="button" class="lightbox__nav lightbox__prev" id="lbPrev" aria-label="السابقة">‹</button>
+  <button type="button" class="lightbox__nav lightbox__next" id="lbNext" aria-label="التالية">›</button>
+  <div class="lightbox__content">
+    <img class="lightbox__img" id="lbImg" src="" alt="">
+    <div class="lightbox__bar">
+      <span id="lbCaption"></span>
+      <a class="ltr" href="https://www.instagram.com/restaurant_le_bardo/" target="_blank" rel="noopener" style="text-decoration:underline">@restaurant_le_bardo</a>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
