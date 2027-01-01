@@ -3,6 +3,7 @@
     ar: {
       top_addr: "135 شارع ديدوش مراد — سيدي امحمد، الجزائر الوسطى",
       brand_name: "الباردو",
+      brand_sub: "Le Bardo · Alger",
       nav_house: "البيت",
       nav_menu: "القائمة",
       nav_gallery: "الصور",
@@ -141,6 +142,7 @@
     fr: {
       top_addr: "135 Rue Didouche Mourad — Sidi M'Hamed, Alger-Centre",
       brand_name: "Le Bardo",
+      brand_sub: "Didouche Mourad · Alger",
       nav_house: "La maison",
       nav_menu: "La carte",
       nav_gallery: "Galerie",
